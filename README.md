@@ -34,28 +34,30 @@ Config Server : `spring.cloud.config.server.git.uri` pointe vers le dossier `cal
 
 Modèle Groq : `openai/gpt-oss-120b`, API compatible OpenAI `https://api.groq.com/openai/v1`.
 
-## Résultats
+##  Quelques Captures des Résultats
 
-**1. Services enregistrés dans Eureka**
+
+![0](images/07.png)
+
 
 ![1](images/1.7.png)
 
-**2. Outils MCP découverts (7 outils)**
+
 
 ![2](images/2.7.png)
 
-**3. Dialogue avec l'agent**
+
 
 ![3](images/3.7.png)
 
-**4. Rafraîchissement de la configuration (traces DEBUG)**
+
 
 ![4](images/4.7.png)
 
-**5. Alternance entre les instances**
+
 
 ![5](images/5.7.png)
-
+![6](images/6.7.png)
 
 ## 3. Réponses aux questions
 
