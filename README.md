@@ -38,23 +38,23 @@ Modèle Groq : `openai/gpt-oss-120b`, API compatible OpenAI `https://api.groq.co
 
 **1. Services enregistrés dans Eureka**
 
-![1](images/1.png)
+![1](images/1 (2).png)
 
 **2. Outils MCP découverts (7 outils)**
 
-![2](images/2.png)
+![2](images/2 (2).png)
 
 **3. Dialogue avec l'agent**
 
-![3](images/3.png)
+![3](images/3 (2).png)
 
 **4. Rafraîchissement de la configuration (traces DEBUG)**
 
-![4](images/4.png)
+![4](images/4(2).png)
 
 **5. Alternance entre les instances**
 
-![5](images/5.png)
+![5](images/5(2).png)
 
 
 ## 3. Réponses aux questions
