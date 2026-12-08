@@ -37,7 +37,7 @@ Modèle Groq : `openai/gpt-oss-120b`, API compatible OpenAI `https://api.groq.co
 ##  Quelques Captures des Résultats
 
 
-![0](images/07.png)
+![0](images/0.7.png)
 
 
 ![1](images/1.7.png)
